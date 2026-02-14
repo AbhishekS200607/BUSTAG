@@ -1,4 +1,9 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import LandingPage from './pages/LandingPage';
+import AboutPage from './pages/AboutPage';
+import FeaturesPage from './pages/FeaturesPage';
+import PricingPage from './pages/PricingPage';
+import ContactPage from './pages/ContactPage';
 import PassengerLanding from './pages/PassengerLanding';
 import PassengerBagStatus from './pages/PassengerBagStatus';
 import ConductorLogin from './pages/ConductorLogin';
@@ -9,8 +14,17 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
+        {/* Landing Page at Root */}
+        <Route path="/" element={<LandingPage />} />
+        
+        {/* Info Pages */}
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/features" element={<FeaturesPage />} />
+        <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        
         {/* Passenger Routes - Public Interface */}
-        <Route path="/" element={<PassengerLanding />} />
+        <Route path="/track" element={<PassengerLanding />} />
         <Route path="/track-bag/:pnr" element={<PassengerBagStatus />} />
 
         {/* Conductor Routes - Protected Interface */}
