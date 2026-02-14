@@ -1,0 +1,7 @@
+-- Temporarily disable RLS for testing
+-- Run this in Supabase SQL Editor
+
+ALTER TABLE passengers DISABLE ROW LEVEL SECURITY;
+ALTER TABLE luggage_logs DISABLE ROW LEVEL SECURITY;
+ALTER TABLE issues DISABLE ROW LEVEL SECURITY;
+ALTER TABLE conductors DISABLE ROW LEVEL SECURITY;
